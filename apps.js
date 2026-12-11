@@ -23,7 +23,7 @@ const sections = [
         description: '検量線作成、重み付け回帰、逆算濃度・相対誤差の評価。',
         icon: 'calibration',
         url: ' https://antibioticslab.shinyapps.io/Calibration_App/',
-        pending: true
+         pending: false
       },
       {
         name: 'Precision / CV Analyzer',
