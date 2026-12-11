@@ -6,7 +6,7 @@ const sections = [
  {name:'Precision / CV Analyzer',tag:'METHOD VALIDATION',description:'Area・Area Ratioの再現性と変動係数の評価。',icon:'cv',url:'',pending:true}]},
  {id:'pk',title:'Clinical Pharmacokinetics',description:'臨床薬物動態・PK/PD解析',apps:[
  {name:'Cefepime PK/PD Analyzer',tag:'PHARMACOKINETICS',description:'血中濃度予測・ベイズ推定・投与設計の研究支援。',icon:'pk',url:'',pending:true},
- {name:'PTA Simulator',tag:'MONTE CARLO',description:'PK/PD目標達成確率のシミュレーション。',icon:'pta',url:'',pending:true}]},
+ {name:'PTA Simulator',tag:'MONTE CARLO',description:'PK/PD目標達成確率のシミュレーション。',icon:'pta',url:' https://antibioticslab.shinyapps.io/Gradient/',pending:true}]},
  {id:'clinical',title:'Clinical Research & Statistics',description:'臨床研究・統計解析支援',apps:[
  {name:'Clinical Research Tools',tag:'STATISTICAL ANALYSIS',description:'今後開発する臨床研究・統計解析ツール。',icon:'stats',url:'',pending:true}]}
 ];
