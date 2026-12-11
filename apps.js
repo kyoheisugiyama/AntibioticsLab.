@@ -1,13 +1,9 @@
 
-// Clinical Pharmacy Research Tools (CPRT)
-// 公開済みShinyアプリのURLを登録
-
 const sections = [
   {
     id: 'analytical',
     title: 'Analytical Chemistry',
     description: '機器分析・定量分析・分析法バリデーション',
-
     apps: [
       {
         name: 'Gradient Analyzer',
@@ -23,7 +19,7 @@ const sections = [
         description: '検量線作成、重み付け回帰、逆算濃度・相対誤差の評価。',
         icon: 'calibration',
         url: 'https://antibioticslab.shinyapps.io/Calibration_App/',
-         pending: false
+        pending: false
       },
       {
         name: 'Precision / CV Analyzer',
@@ -35,12 +31,10 @@ const sections = [
       }
     ]
   },
-
   {
     id: 'pk',
     title: 'Clinical Pharmacokinetics',
     description: '臨床薬物動態・PK/PD解析',
-
     apps: [
       {
         name: 'Cefepime PK/PD Analyzer',
@@ -60,12 +54,10 @@ const sections = [
       }
     ]
   },
-
   {
     id: 'clinical',
     title: 'Clinical Research & Statistics',
     description: '臨床研究・統計解析支援',
-
     apps: [
       {
         name: 'Clinical Research Tools',
